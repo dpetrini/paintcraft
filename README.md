@@ -1,5 +1,8 @@
 # PaintCraft
 
+Want some computing nostalgia, or maybe create simple diagrams, or edit locally an
+image as before?
+Also good for screen capture minor adjustments or text writing before saving. 
 A simple hand-painting program in the classic gray style: pencil, brush, airbrush,
 eraser, fill, color picker, magnifier, text, line, curve, rectangle, polygon,
 ellipse and rounded rectangle, with selections, copy/paste, undo/redo and
