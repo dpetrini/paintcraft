@@ -1,0 +1,7 @@
+# Build output
+/target/
+# Ready-made programs: published on the GitHub Releases page, not committed
+/dist/
+# Test pictures taken by --screenshot and scratch reference copies
+/shots/
+.DS_Store
