@@ -10,6 +10,8 @@ eraser, fill, color picker, magnifier, text, line, curve, rectangle, polygon,
 ellipse and rounded rectangle, with selections, copy/paste, undo/redo and
 open/save in PNG, BMP, JPEG, GIF and TIFF.
 
+![Screenshot do app](assets/hello_paint.png)
+
 ## Download
 
 Ready-made programs are on the **Releases** page of this repository
